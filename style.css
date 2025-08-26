@@ -1,0 +1,374 @@
+body {
+  font-family: 'Helvetica', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+  color: #333;
+}
+
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background: #764ba2;
+  color: white;
+  padding: 10px 10px;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.menu-lateral h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.4);
+  padding-bottom: 5px;
+}
+
+.menu-lateral a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.menu-lateral a:hover {
+  background: #667eea;
+}
+
+main {
+  margin-left: 220px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+}
+
+section {
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 40px;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+  margin-top: 0;
+  color: #444;
+}
+
+pre {
+  background: #2d2d2d;
+  color: #f8f8f2;
+  padding: 15px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+code {
+  display: block;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  margin-top: 40px;
+}
+
+.caixa {
+  background: lightblue;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.borda {
+  border: 3px solid #ff4d6d;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.caixa-dim {
+  width: 150px;
+  height: 100px;
+  background: lightcoral;
+}
+
+.caixa-box {
+  width: 150px;
+  padding: 10px;
+  border: 3px solid black;
+  margin: 15px;
+}
+
+.caixa-outline {
+  outline: 3px dashed red;
+  padding: 10px;
+}
+
+.texto-exemplo {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.texto-estilizado {
+  font-family: "Courier New", monospace;
+  font-size: 18px;
+  color: darkgreen;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.bloco {
+  display: inline-block;
+  background: #6e1c8f;
+  color: white;
+  padding: 20px;
+  margin: 5px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea,
+button {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+}
+
+.caixa-transparente {
+  background: purple;
+  color: white;
+  padding: 20px;
+  opacity: 0.6;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.tabela {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.tabela th, .tabela td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+
+.tabela th {
+  background: #667eea;
+  color: white;
+}
+
+#backgrounds {
+  background: linear-gradient(120deg, #74ebd5, #9face6);
+  color: white;
+}
+
+.lista-estilizada {
+  padding-left: 20px;
+}
+
+.lista-estilizada li:nth-child(1) { list-style-type: square; }
+.lista-estilizada li:nth-child(2) { list-style-type: circle; }
+.lista-estilizada li:nth-child(3) { list-style-type: none; }
+
+#links a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+#links a:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.caixa-inline {
+  display: inline-block;
+  width: 120px;
+  height: 80px;
+  background: #55efc4;
+  margin: 5px;
+  text-align: center;
+  line-height: 80px;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.caixa-float {
+  float: left;
+  width: 100px;
+  height: 100px;
+  background: #74b9ff;
+  margin: 10px;
+  text-align: center;
+  line-height: 100px;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.caixa-align {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  background: #ffeaa7;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+#combinators p,
+#pseudo-classes p,
+#pseudo-elements p,
+#how\ to p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.navbar a {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #667eea;
+  color: white;
+  text-decoration: none;
+  margin-right: 5px;
+  border-radius: 8px;
+}
+
+.navbar a:hover {
+  background: #764ba2;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background: #667eea;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  border-radius: 5px;
+  z-index: 10;
+}
+
+.dropdown-content a {
+  color: #333;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.caixa-max {
+  width: 100%;
+  max-width: 300px;
+  background: lightgreen;
+  padding: 10px;
+}
+
+.caixa-overflow {
+  width: 200px;
+  height: 50px;
+  overflow: scroll;
+  border: 1px solid black;
+}
+
+/* Responsividade */
+@media screen and (max-width: 768px) {
+  .menu-lateral {
+    position: relative;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  .menu-lateral a {
+    margin: 5px;
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  main {
+    margin-left: 0;
+    padding: 10px;
+  }
+
+  section {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  header {
+    padding: 20px 10px;
+  }
+}

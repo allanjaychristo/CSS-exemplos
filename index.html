@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo de CSS por Tópicos</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pap3JUEa+a6F0J1p1rX3+vXyO8fW5Zf8fj9VgH1h7f6iYyK5y6ZbVR8gQpHh45ZgTzNnsD1BxRrUdyMKP5jbOg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+<header>
+  <h1>Exemplos CSS</h1>
+  <p>Cada seção mostra um tópico do CSS com sua sintaxe ou explicação</p>
+</header>
+
+<nav class="menu-lateral">
+  <h3>Seções</h3>
+  <a href="#home">HOME</a>
+  <a href="#introduction">Introduction</a>
+  <a href="#syntax">Syntax</a>
+  <a href="#how to">How To</a>
+  <a href="#comments">Comments</a>
+  <a href="#selectors">Selectors</a>
+  <a href="#comments">Comments</a>
+  <a href="#colors">Colors</a>
+  <a href="#backgrounds">Backgrounds</a>
+  <a href="#bordas">Borders</a>
+  <a href="#espacamento">Margens & Padding</a>
+  <a href="#height-width">Height/Width</a>
+  <a href="#box-model">Box Model</a>
+  <a href="#outline">Outline</a>
+  <a href="#text">Text</a>
+  <a href="#fonts">Fonts</a>
+  <a href="#icons">Icons</a>
+  <a href="#links">Links</a>
+  <a href="#listas">Lists</a>
+  <a href="#tables">Tables</a>
+  <a href="#display">Display</a>
+  <a href="#max-width">Max-width</a>
+  <a href="#position">Position</a>
+  <a href="#overflow">Overflow</a>
+  <a href="#opacity">Opacity</a>
+  <a href="#forms">Forms</a>
+  <a href="#errors">Errors</a>
+   <a href="#float">CSS Float</a>
+  <a href="#inline-block">CSS Inline-block</a>
+  <a href="#align">CSS Align</a>
+  <a href="#combinators">CSS Combinators</a>
+  <a href="#pseudo-classes">CSS Pseudo-classes</a>
+  <a href="#pseudo-elements">CSS Pseudo-elements</a>
+  <a href="#navbar">CSS Navigation Bar</a>
+  <a href="#dropdowns">CSS Dropdowns</a>
+</nav>
+
+<main>
+
+  <section id="home">
+    <h2>HOME 🏠</h2>
+    <p>Bem-vindo á minha página!.</p>
+  </section>
+
+  <section id="introduction">
+    <h2>Introduction 📖</h2>
+    <p>O que é CSS?
+CSS é a linguagem que usamos para estilizar uma página da Web.
+<br>
+- CSS significa Cascading Style Sheets<br>
+- CSS descreve como os elementos HTML devem ser exibidos na tela, papel ou em outras mídias<br>
+- CSS economiza muito trabalho. Pode controlar o layout de Várias páginas da web de uma só vez<br>
+- As folhas de estilo externas são armazenadas em arquivos CSS
+</p>
+  </section>
+
+  <section id="syntax">
+    <h2>Syntax ⌨️</h2>
+    <p>Refere-se às regras e estrutura utilizadas para escrever estilos que definem a aparência de elementos em uma página web.</p>
+    <pre><code>
+/* Exemplo de regra CSS básica */
+p {
+  color: blue;
+  font-size: 16px;
+}
+    </code></pre>
+  </section>
+
+  <section id="selectors">
+    <h2>Selectors 🎯</h2>
+    <p>Os seletores CSS são usados para "localizar" (ou selecionar) os elementos HTML que você quer estilizar.</p>
+    <pre><code>
+/* Seletor de classe */
+.minha-classe {
+  color: red;
+}
+
+/* Seletor de ID */
+#meu-id {
+  font-weight: bold;
+}
+    </code></pre>
+  </section>
+
+  <section id="how to">
+  <h2>How To 🛠️</h2>
+  <p>Exemplos de como aplicar CSS passo a passo em seus elementos HTML.</p>
+</section>
+
+<section id="float">
+  <h2>CSS Float 🌊</h2>
+  <div class="caixa-float">Caixa flutuante</div>
+  <pre><code>
+.caixa-float {
+  float: left;
+  width: 100px;
+  height: 100px;
+  background: #74b9ff;
+  margin: 10px;
+}
+  </code></pre>
+</section>
+
+<section id="inline-block">
+  <h2>CSS Inline-block 📦</h2>
+  <div class="caixa-inline">Inline-block 1</div>
+  <div class="caixa-inline">Inline-block 2</div>
+  <pre><code>
+.caixa-inline {
+  display: inline-block;
+  width: 120px;
+  height: 80px;
+  background: #55efc4;
+  margin: 5px;
+  text-align: center;
+  line-height: 80px;
+}
+  </code></pre>
+</section>
+
+<section id="align">
+  <h2>CSS Align 🎯</h2>
+  <div class="caixa-align">Alinhamento central</div>
+  <pre><code>
+.caixa-align {
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  height: 100px;
+  background: #ffeaa7;
+}
+  </code></pre>
+</section>
+
+<section id="combinators">
+  <h2>CSS Combinators ⚡</h2>
+  <p>Os combinadores permitem selecionar elementos com base em sua relação com outros elementos.</p>
+  <pre><code>
+/* Exemplo de combinadores */
+div > p { color: red; }    /* filho direto */
+div p { color: blue; }     /* descendente */
+div + p { color: green; }  /* próximo irmão */
+div ~ p { color: orange; } /* irmãos gerais */
+  </code></pre>
+</section>
+
+<section id="pseudo-classes">
+  <h2>CSS Pseudo-classes 🌟</h2>
+  <p>Permitem estilizar elementos em estados específicos.</p>
+  <pre><code>
+a:hover { color: red; }
+input:focus { border-color: blue; }
+li:first-child { font-weight: bold; }
+  </code></pre>
+</section>
+
+<section id="pseudo-elements">
+  <h2>CSS Pseudo-elements ✨</h2>
+  <p>Permitem estilizar partes específicas de elementos.</p>
+  <pre><code>
+p::first-line { font-weight: bold; }
+p::after { content: "✔"; color: green; }
+  </code></pre>
+</section>
+
+<section id="navbar">
+  <h2>CSS Navigation Bar 🧭</h2>
+  <p>Exemplo simples de barra de navegação.</p>
+  <div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">Sobre</a>
+    <a href="#">Contato</a>
+  </div>
+  <pre><code>
+.navbar a {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #667eea;
+  color: white;
+  text-decoration: none;
+  margin-right: 5px;
+}
+.navbar a:hover {
+  background: #764ba2;
+}
+  </code></pre>
+</section>
+
+<section id="dropdowns">
+  <h2>CSS Dropdowns ⬇️</h2>
+  <p>Exemplo de menu suspenso.</p>
+  <div class="dropdown">
+    <button class="dropbtn">Menu</button>
+    <div class="dropdown-content">
+      <a href="#">Item 1</a>
+      <a href="#">Item 2</a>
+      <a href="#">Item 3</a>
+    </div>
+  </div>
+  <pre><code>
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+}
+.dropdown:hover .dropdown-content { display: block; }
+  </code></pre>
+</section>
+
+
+  <section id="comments">
+    <h2>Comments 💬</h2>
+    <p>Um comentário CSS é colocado dentro do elemento HTML e começa com e termina com :/* */</p>
+    <pre><code>
+/* Este é um comentário em CSS */
+p {
+  color: green; /* Comentário ao lado de uma regra */
+}
+    </code></pre>
+  </section>
+
+  <section id="colors">
+    <h2>Colors 🌈</h2>
+    <p>Em CSS, as cores são especificadas usando um nome de cor predefinido ou com um valor RGB, HEX, HSL, RGBA, HSLA.</p>
+    <pre><code>
+/* Cor por nome */
+h1 { color: red; }
+/* Cor em HEX */
+h2 { color: #ff5733; }
+/* Cor em RGB */
+h3 { color: rgb(100, 200, 50); }
+    </code></pre>
+  </section>
+
+  <section id="backgrounds">
+    <h2>CSS Backgrounds 🎨</h2>
+    <p>Este bloco usa <strong>background gradiente</strong>.</p>
+    <pre><code>
+#backgrounds {
+  background: linear-gradient(120deg, #74ebd5, #9face6);
+  color: white;
+}
+    </code></pre>
+  </section>
+
+  <section id="bordas">
+    <h2>CSS Borders 🖼️</h2>
+    <div class="borda">Borda arredondada e colorida.</div>
+    <pre><code>
+.borda {
+  border: 3px solid #ff4d6d;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+    </code></pre>
+  </section>
+
+  <section id="espacamento">
+    <h2>CSS Margins e Padding 📦</h2>
+    <div class="caixa">Caixa com margem e padding.</div>
+    <pre><code>
+.caixa {
+  background: lightblue;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 10px;
+}
+    </code></pre>
+  </section>
+
+  <section id="height-width">
+    <h2>Height/Width 📏</h2>
+    <div class="caixa-dim">Caixa simples</div>
+    <pre><code>
+.caixa-dim {
+  width: 150px;
+  height: 100px;
+  background: lightcoral;
+}
+    </code></pre>
+  </section>
+
+  <section id="box-model">
+    <h2>Box Model 📐</h2>
+    <div class="caixa-box">Conteúdo</div>
+    <pre><code>
+.caixa-box {
+  width: 150px;
+  padding: 10px;
+  border: 3px solid black;
+  margin: 15px;
+}
+    </code></pre>
+  </section>
+
+  <section id="outline">
+    <h2>Outline 🖊️</h2>
+    <div class="caixa-outline">Outline Exemplo</div>
+    <pre><code>
+.caixa-outline {
+  outline: 3px dashed red;
+  padding: 10px;
+}
+    </code></pre>
+  </section>
+
+  <section id="text">
+    <h2>Text ✍️</h2>
+    <p class="texto-exemplo">Texto centralizado, maiúsculo e espaçado</p>
+    <pre><code>
+.texto-exemplo {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+    </code></pre>
+  </section>
+
+  <section id="fonts">
+    <h2>CSS Fonts & Text 📝</h2>
+    <p class="texto-estilizado">Texto estilizado com outra fonte.</p>
+    <pre><code>
+.texto-estilizado {
+  font-family: "Courier New", monospace;
+  font-size: 18px;
+  color: darkgreen;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+    </code></pre>
+  </section>
+
+<section id="icons">
+  <h2>CSS Icons ⭐</h2>
+  <p>
+    Os ícones podem ser facilmente adicionados à sua página HTML, usando uma biblioteca de ícones:
+    <i class="fa-solid fa-cloud"></i>
+    <i class="fa-solid fa-heart"></i>
+    <i class="fa-solid fa-car"></i>
+    <i class="fa-solid fa-file"></i>
+    <i class="fa-solid fa-bars"></i>
+  </p>
+
+  <pre><code>
+&lt;i class="fa-solid fa-cloud"&gt;&lt;/i&gt;
+&lt;i class="fa-solid fa-heart"&gt;&lt;/i&gt;
+&lt;i class="fa-solid fa-car"&gt;&lt;/i&gt;
+&lt;i class="fa-solid fa-file"&gt;&lt;/i&gt;
+&lt;i class="fa-solid fa-bars"&gt;&lt;/i&gt;
+  </code></pre>
+</section>
+
+
+  <section id="links">
+    <h2>CSS Links e Hover 🔗</h2>
+    <a href="#">Passe o mouse aqui</a>
+    <pre><code>
+#links a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+#links a:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+    </code></pre>
+  </section>
+
+  <section id="listas">
+    <h2>CSS Lists ✅</h2>
+    <ul class="lista-estilizada">
+      <li>Item com quadrado</li>
+      <li>Item com círculo</li>
+      <li>Item sem marcador</li>
+    </ul>
+    <pre><code>
+.lista-estilizada li:nth-child(1) { list-style-type: square; }
+.lista-estilizada li:nth-child(2) { list-style-type: circle; }
+.lista-estilizada li:nth-child(3) { list-style-type: none; }
+    </code></pre>
+  </section>
+
+  <section id="tables">
+    <h2>Tables 📊</h2>
+    <table class="tabela">
+      <tr><th>Nome</th><th>Nascimento</th></tr>
+      <tr><td>Allan</td><td>29/12/2008</td></tr>
+      <tr><td>Larissa</td><td>28/12/2008</td></tr>
+    </table>
+    <pre><code>
+.tabela {
+  border-collapse: collapse;
+  width: 100%;
+}
+.tabela th, .tabela td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+.tabela th {
+  background: #667eea;
+  color: white;
+}
+    </code></pre>
+  </section>
+
+  <section id="display">
+    <h2>CSS Display 📐</h2>
+    <div class="bloco">VENERE</div>
+    <div class="bloco">VAI</div>
+    <div class="bloco">VENUS</div>
+    <pre><code>
+.bloco {
+  display: inline-block;
+  background: #ff7675;
+  color: white;
+  padding: 20px;
+  margin: 5px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+    </code></pre>
+  </section>
+
+  <section id="max-width">
+    <h2>Max-width ↔️</h2>
+    <div class="caixa-max">Caixa responsiva</div>
+    <pre><code>
+.caixa-max {
+  width: 100%;
+  max-width: 300px;
+  background: lightgreen;
+  padding: 10px;
+}
+    </code></pre>
+  </section>
+
+  <section id="position">
+    <h2>CSS Position & Z-index 📍</h2>
+    <div class="caixa-relativa">
+      <span class="titulo-relativa">Relativa</span>
+      <div class="caixa-absoluta">Absoluta</div>
+    </div>
+    <pre><code>
+.caixa-relativa {
+  position: relative;
+  background: #ffeaa7;
+  padding: 30px;
+  height: 120px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.caixa-absoluta {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  background: #fdcb6e;
+  padding: 10px;
+  border-radius: 5px;
+  z-index: 10;
+}
+    </code></pre>
+  </section>
+
+  <section id="overflow">
+    <h2>Overflow 🌊</h2>
+    <div class="caixa-overflow">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vitae.
+    </div>
+    <pre><code>
+.caixa-overflow {
+  width: 200px;
+  height: 50px;
+  overflow: scroll; /* ou hidden */
+  border: 1px solid black;
+}
+    </code></pre>
+  </section>
+
+  <section id="opacity">
+    <h2>CSS Opacity ✨</h2>
+    <div class="caixa-transparente">Sou semitransparente</div>
+    <pre><code>
+.caixa-transparente {
+  background: purple;
+  color: white;
+  padding: 20px;
+  opacity: 0.6;
+  text-align: center;
+  border-radius: 10px;
+}
+    </code></pre>
+  </section>
+
+  <section id="forms">
+    <h2>📋 CSS Forms 📋</h2>
+    <form>
+      <label for="rita">Rita Lee é...:</label>
+      <input type="text" id="rita">
+      <button>Enviar</button>
+    </form>
+    <pre><code>
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input, textarea, button {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+button {
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+}
+    </code></pre>
+  </section>
+
+  <section id="errors">
+    <h2>Errors ⚠️</h2>
+    <p>Seções de erro servem para alertar sobre problemas de CSS ou sintaxe incorreta.</p>
+  </section>
+
+</main>
+
+<footer>
+  Todos os conteúdos tem base da W3Schools
+</footer>
+
+</body>
+</html>
